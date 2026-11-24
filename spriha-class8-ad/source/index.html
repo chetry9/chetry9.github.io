@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><title>Spriha Class 8 Ad</title>
+<!--
+  SPRIHA EDUCATION CARE — "ভিত্তি মজবুত তো, ভবিষ্যৎ এগিয়ে যাবে!"
+  Frame-accurate motion graphics. seek(t) renders the frame at video time t (seconds).
+  All cue times are written in voice-over time and shifted by OFF (see TIMELINE.md).
+-->
+<style>
+@font-face{font-family:Disp;src:url(fonts/baloo-da-2-bengali-800-normal.woff2);font-weight:800}
+@font-face{font-family:Hind;src:url(fonts/hind-siliguri-bengali-500-normal.woff2);font-weight:500}
+@font-face{font-family:Hind;src:url(fonts/hind-siliguri-bengali-600-normal.woff2);font-weight:600}
+@font-face{font-family:Hind;src:url(fonts/hind-siliguri-bengali-700-normal.woff2);font-weight:700}
+@font-face{font-family:Noto;src:url(fonts/noto-sans-bengali-bengali-700-normal.woff2);font-weight:700}
+@font-face{font-family:Noto;src:url(fonts/noto-sans-bengali-bengali-800-normal.woff2);font-weight:800}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(fonts/inter-greek-700-normal.woff2);font-weight:700;unicode-range:U+0370-03FF}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-700-normal.woff2);font-weight:700;unicode-range:U+0100-024F,U+2000-22FF}
+:root{--royal:#1F65AD;--royal2:#1748B5;--sky:#3B74B9;--yellow:#FFCE27;--navy:#101C35;--white:#fff}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--navy);color:#fff;font-family:Inter,Hind,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.layer{position:absolute;inset:0}
+.abs{position:absolute}
+.cx{left:0;right:0;text-align:center}
+svg{position:absolute;left:0;top:0;overflow:visible}
+.disp{font-family:Mont,Disp;font-weight:800;line-height:1.16}
+.body{font-family:Inter,Hind;font-weight:700}
+.w{display:inline-block;white-space:pre}
+.y{color:var(--yellow)}
+.pill{display:inline-flex;align-items:center;gap:16px;border-radius:999px;padding:12px 34px}
+.shadow{text-shadow:0 6px 30px rgba(5,12,30,.55)}
+</style></head>
+<body><div id="stage">
+
+<!-- ===== SCENE 01 : THE BIG QUESTION ===== -->
+<div class="scene" id="s1" style="background:radial-gradient(ellipse 90% 70% at 62% 38%,#1F4E9E 0%,#14306A 45%,#101C35 100%)">
+ <svg width="1080" height="1920" id="s1far"></svg>
+ <div class="layer" id="s1cam"><svg width="1080" height="1920" id="s1svg"></svg></div>
+ <div class="abs" id="s1light" style="left:380px;top:-300px;width:900px;height:1300px;background:radial-gradient(ellipse at 50% 40%,rgba(255,206,39,.28),rgba(255,206,39,0) 65%);mix-blend-mode:screen"></div>
+ <div class="abs cx disp shadow" id="s1q1" style="top:200px;font-size:104px"><span class="y">Class 8</span>-এ উঠছে<br>তোমার সন্তান?</div>
+ <div class="abs cx disp shadow" id="s1q2" style="top:210px;font-size:84px">নতুন ক্লাসের প্রস্তুতি<br><span class="y">কি শুরু হয়েছে?</span></div>
+</div>
+
+<!-- ===== SCENE 02 : BUILD A STRONG FOUNDATION ===== -->
+<div class="scene" id="s2" style="background:radial-gradient(ellipse 100% 80% at 50% 55%,#2D7BD0 0%,#1F65AD 45%,#163F82 100%)">
+ <svg width="1080" height="1920" id="s2bg"></svg>
+ <div class="abs cx disp shadow" id="s2t1" style="top:190px;font-size:76px">নতুন ক্লাস<span style="color:rgba(255,255,255,.45)">  •  </span><span class="y">নতুন চ্যালেঞ্জ</span></div>
+ <div class="abs cx disp shadow" id="s2t2" style="top:310px;font-size:80px">প্রস্তুতি শুরু হোক<br>এখন থেকেই!</div>
+ <div class="layer" id="s2cam"><svg width="1080" height="1920" id="s2svg"></svg></div>
+ <div class="abs cx" id="s2tag" style="top:1385px"><span class="pill body" style="background:var(--yellow);color:var(--navy);font-size:48px">মজবুত <span style="font-family:Mont;font-weight:800">Foundation</span></span></div>
+</div>
+
+<!-- ===== SCENE 03 : ADVANTAGES ===== -->
+<div class="scene" id="s3" style="background:linear-gradient(165deg,#2A74C4 0%,#1F65AD 38%,#123A7A 100%)">
+ <svg width="1080" height="1920" id="s3bg"></svg>
+ <!-- 01 small batch -->
+ <div class="layer" id="a1">
+  <svg width="1080" height="1920" id="a1svg"></svg>
+  <div class="abs cx" id="a1t" style="top:1275px">
+   <div class="disp" id="a1l1" style="font-size:72px">এক ব্যাচে সর্বোচ্চ</div>
+   <div class="disp y" id="a1l2" style="font-size:150px;line-height:1.05"><span id="a1n">২০</span> জন</div>
+  </div>
+ </div>
+ <!-- 02 mentors -->
+ <div class="layer" id="a2">
+  <svg width="1080" height="1920" id="a2svg"></svg>
+  <div class="abs pill" id="a2p1" style="left:110px;top:560px;background:#fff;color:var(--navy);font-family:Mont;font-weight:800;font-size:46px">BUET</div>
+  <div class="abs pill" id="a2p2" style="left:690px;top:560px;background:var(--yellow);color:var(--navy);font-family:Mont;font-weight:800;font-size:46px">Medical</div>
+  <div class="abs cx disp" id="a2t" style="top:1260px;font-size:92px"><span class="y">BUET</span> ও মেডিকেলের<br>মেন্টর</div>
+ </div>
+ <!-- 03 scholarship -->
+ <div class="layer" id="a3">
+  <svg width="1080" height="1920" id="a3svg"></svg>
+  <div class="abs cx disp" id="a3t" style="top:1290px;font-size:96px">জুনিয়র বৃত্তির<br><span class="y">প্রস্তুতি</span></div>
+ </div>
+ <div class="abs" id="idx" style="left:90px;top:330px;font-family:Mont;font-weight:900;font-size:40px;color:var(--yellow);letter-spacing:4px"><span id="idxn">01</span><span style="color:rgba(255,255,255,.5)"> / 03</span></div>
+ <div class="abs cx" id="bug" style="top:150px"><span class="pill" style="background:#fff;padding:10px 34px 10px 18px;box-shadow:0 14px 40px rgba(5,12,30,.3)"><img src="assets/logo.png" style="height:118px"><span class="body" style="color:var(--royal);font-size:42px">স্পৃহা এডুকেশন কেয়ার</span></span></div>
+</div>
+
+<!-- ===== SCENE 04 : A BRIGHTER FUTURE (pathway) ===== -->
+<div class="scene" id="s4" style="background:linear-gradient(180deg,#0E1A33 0%,#13306A 55%,#1A4A93 100%)">
+ <svg width="1080" height="1920" id="s4far"></svg>
+ <svg width="1080" height="1920" id="s4mid"></svg>
+ <div class="layer" id="s4cam"><svg width="1080" height="1920" id="s4svg"></svg></div>
+ <div class="abs cx disp shadow" id="s4t" style="top:190px;font-size:88px">সন্তানের শেখার পথে<br><span class="y">সঠিক দিকনির্দেশনা।</span></div>
+ <div class="abs cx body shadow" id="s4t2" style="top:430px;font-size:46px;color:#DCE8FF">বেছে নিন একটি পরিকল্পিত শিক্ষার পরিবেশ</div>
+</div>
+
+<!-- ===== SCENE 05/06 : BRAND REVEAL + ADMISSION ===== -->
+<div class="scene" id="s6" style="background:linear-gradient(160deg,#1748B5 0%,#163C8E 30%,#101C35 78%)">
+ <svg width="1080" height="1920" id="s6bg"></svg>
+ <div class="abs cx" id="f1" style="top:528px;font-family:Mont;font-weight:800;font-size:40px;letter-spacing:9px">SPRIHA EDUCATION CARE</div>
+ <div class="abs cx" id="f2" style="top:585px;font-family:Mont;font-weight:900;font-size:150px;line-height:1;color:var(--yellow);letter-spacing:2px">CLASS 8</div>
+ <div class="abs cx" id="f3" style="top:742px;font-family:Mont;font-weight:800;font-size:70px;line-height:1;letter-spacing:10px">NEW BATCH</div>
+ <div class="abs cx" id="f4" style="top:848px"><span class="pill" style="border:4px solid var(--yellow);font-family:Mont;font-weight:800;font-size:46px;letter-spacing:6px;padding:8px 40px">JANUARY 2027</span></div>
+ <div class="abs cx" id="f5" style="top:958px"><span style="display:inline-block;background:var(--yellow);color:var(--navy);font-family:Disp;font-weight:800;font-size:92px;line-height:1.15;padding:6px 60px 0;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.35)">ভর্তি চলছে</span></div>
+ <div class="abs cx body" id="f6" style="top:1108px;font-size:44px;color:#E4ECFA">আজই ভর্তি সম্পর্কে জানতে যোগাযোগ করুন</div>
+ <div class="abs" id="f7" style="left:120px;top:1180px;width:840px;height:168px;border-radius:84px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.4);display:flex;align-items:center;overflow:hidden">
+  <div id="f7ic" style="flex:none;width:128px;height:128px;margin-left:20px;border-radius:50%;background:var(--royal2);display:flex;align-items:center;justify-content:center">
+   <svg width="66" height="66" viewBox="0 0 24 24" style="position:static"><path fill="#FFCE27" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+  <div style="flex:1;text-align:center;font-family:Mont;font-weight:800;font-size:84px;color:var(--navy);letter-spacing:1px;margin-right:28px;white-space:nowrap">01341-629475</div>
+  <div id="f7sh" class="abs" style="top:0;bottom:0;width:160px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent)"></div>
+ </div>
+ <div class="abs cx" id="f8" style="top:1378px"><span class="pill" style="background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.35);padding:14px 36px 10px 26px">
+  <svg width="44" height="56" viewBox="0 0 24 30" style="position:static"><path fill="#FFCE27" d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 30 12 30s12-9.2 12-18.1C24 5.3 18.6 0 12 0zm0 16.6a4.7 4.7 0 1 1 0-9.4 4.7 4.7 0 0 1 0 9.4z"/></svg>
+  <span class="body" style="font-size:42px">সেক্টর-০৬, রোড-১০, হাউজ-৩৪, উত্তরা, ঢাকা</span></span></div>
+ <div class="abs cx" id="f9" style="top:1490px;font-family:Disp;font-weight:800;font-size:56px;color:var(--yellow)">স্থির লক্ষ্যে সুনিশ্চিত যাত্রা...</div>
+</div>
+
+<!-- logo hexagon (shared by brand reveal + final screen) -->
+<div class="abs" id="hex" style="left:120px;top:440px;width:840px;height:840px;display:none">
+ <svg width="840" height="840" viewBox="-420 -420 840 840" id="hexsvg"></svg>
+ <img id="hexlogo" src="assets/logo.png" style="position:absolute;left:229px;top:120px;height:600px">
+</div>
+<!-- geometric block wipe -->
+<div class="abs" id="wipe" style="inset:0;display:none"></div>
+</div>
+
+<script>
+// ================= utilities =================
+const OFF=0.4;                 // VO starts 0.4 s into the video
+const c=x=>x+OFF;              // VO-time cue -> video time
+const VO_END=38.92;
+const DUR=+(VO_END+OFF+3.3).toFixed(2);  // 42.62 s, final screen holds > 5 s
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,p)=>a+(b-a)*p;
+const E={lin:t=>t,out:t=>1-Math.pow(1-t,3),out5:t=>1-Math.pow(1-t,5),in:t=>t*t*t,
+ io:t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,
+ sio:t=>-(Math.cos(Math.PI*t)-1)/2,
+ back:t=>{const k=1.6;return 1+(k+1)*Math.pow(t-1,3)+k*Math.pow(t-1,2)},
+ soft:t=>{const k=.9;return 1+(k+1)*Math.pow(t-1,3)+k*Math.pow(t-1,2)}};
+const P=(t,a,d,e=E.out)=>e(cl((t-a)/d));
+function st(el,o){
+ if(typeof el==='string')el=$(el);
+ let tr='';
+ if(o.x!==undefined||o.y!==undefined)tr+=`translate(${(o.x||0).toFixed(2)}px,${(o.y||0).toFixed(2)}px) `;
+ if(o.r)tr+=`rotate(${o.r.toFixed(2)}deg) `;
+ if(o.s!==undefined)tr+=`scale(${o.s.toFixed(4)}) `;
+ if(o.sx!==undefined||o.sy!==undefined)tr+=`scale(${(o.sx??1).toFixed(4)},${(o.sy??1).toFixed(4)}) `;
+ el.style.transform=tr;
+ if(o.o!==undefined)el.style.opacity=cl(o.o).toFixed(3);
+ if(o.blur!==undefined)el.style.filter=o.blur>.05?`blur(${o.blur.toFixed(2)}px)`:'none';
+ if(o.clip!==undefined)el.style.clipPath=o.clip;
+}
+const sa=(el,k,v)=>(typeof el==='string'?$(el):el).setAttribute(k,v);
+const show=(id,t,a,b)=>{const v=t>=a&&t<b;$(id).style.display=v?'block':'none';return v};
+function prepKT(el){
+ const out=[];
+ [...el.childNodes].forEach(n=>{
+  if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;
+    if(/^\s+$/.test(w)){out.push(document.createTextNode(w));return;}
+    const s=document.createElement('span');s.className='w';s.textContent=w;out.push(s);});}
+  else if(n.nodeName==='BR'){out.push(n.cloneNode())}
+  else{const s=document.createElement('span');s.className='w';s.appendChild(n.cloneNode(true));out.push(s);}
+ });el.innerHTML='';out.forEach(n=>el.appendChild(n));
+}
+// kinetic word reveal (rise + unblur), optional exit
+function kin(id,t,a,{stg=.07,d=.6,dy=60,out=null}={}){
+ const ws=$(id).querySelectorAll(':scope > .w');
+ ws.forEach((w,i)=>{const p=P(t,a+i*stg,d,E.soft);const q=cl((t-a-i*stg)/(d*.55));
+  let o=q,y=(1-p)*dy,b=(1-q)*10;
+  if(out!==null){const e=P(t,out+i*.03,.35,E.in);o*=1-e;y-=e*40;b+=e*8;}
+  st(w,{y,o,blur:b});});
+}
+let seed=1;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+
+// ---------- 2.5D primitives (cabinet oblique projection) ----------
+const DX=.5,DY=-.36;
+function shade(hex,k){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;
+ const f=v=>Math.round(k>=0?v+(255-v)*k:v*(1+k));return`rgb(${f(r)},${f(g)},${f(b)})`;}
+function box(x,y,w,h,d,col,{edge=null,id='',cls='',inner=''}={}){
+ const ox=d*DX,oy=d*DY;
+ return `<g ${id?`id="${id}"`:''} class="${cls}">
+ <polygon points="${x},${y} ${x+w},${y} ${x+w+ox},${y+oy} ${x+ox},${y+oy}" fill="${shade(col,.28)}"/>
+ <polygon points="${x+w},${y} ${x+w+ox},${y+oy} ${x+w+ox},${y+h+oy} ${x+w},${y+h}" fill="${shade(col,-.32)}"/>
+ <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${col}"/>
+ ${edge?`<path d="M${x},${y} H${x+w} L${x+w+ox},${y+oy}" stroke="${edge}" stroke-width="3" fill="none" opacity=".9"/>`:''}
+ ${inner}</g>`;
+}
+// seven-segment geometric digits
+const SEG={W:230,H:420,T:46};
+function segPoly(s){const {W,H,T}=SEG,h=T/2,g=7;
+ const hz=(yc)=>{const x1=h+g,x2=W-h-g;return`${x1},${yc} ${x1+h},${yc-h} ${x2-h},${yc-h} ${x2},${yc} ${x2-h},${yc+h} ${x1+h},${yc+h}`};
+ const vt=(xc,y1,y2)=>{y1+=g;y2-=g;return`${xc},${y1} ${xc+h},${y1+h} ${xc+h},${y2-h} ${xc},${y2} ${xc-h},${y2-h} ${xc-h},${y1+h}`};
+ return {a:hz(h),g:hz(H/2),d:hz(H-h),f:vt(h,h,H/2),e:vt(h,H/2,H-h),b:vt(W-h,h,H/2),c:vt(W-h,H/2,H-h)}[s];}
+function segExtrude(s,front,back,depth=26){
+ let o='';const n=10;for(let i=n;i>=1;i--){const k=i/n;o+=`<polygon points="${segPoly(s)}" transform="translate(${depth*DX*k*2},${depth*DY*k*2})" fill="${back}"/>`;}
+ return o+`<polygon points="${segPoly(s)}" fill="${front}"/>`;
+}
+function hexPts(r,rot=-90){let p=[];for(let i=0;i<6;i++){const a=(rot+i*60)*Math.PI/180;p.push(`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)}`)}return p.join(' ')}
+
+// ================= build =================
+const S1={steps:[]};
+function build(){
+ // ---------- S1 far parallax ----------
+ seed=4;let s='';
+ for(let i=0;i<26;i++){const x=rnd()*1080,y=rnd()*1920,r=6+rnd()*22;
+  s+=rnd()<.5?`<rect class="fp" data-x="${x}" data-y="${y}" data-k="${.2+rnd()*.4}" x="${-r/2}" y="${-r/2}" width="${r}" height="${r}" fill="none" stroke="#5E8FE0" stroke-width="2" opacity="${.15+rnd()*.25}"/>`
+   :`<circle class="fp" data-x="${x}" data-y="${y}" data-k="${.2+rnd()*.4}" r="${r/4}" fill="#FFCE27" opacity="${.15+rnd()*.35}"/>`;}
+ $('s1far').innerHTML=s;
+ // ---------- S1 staircase + digits ----------
+ s=`<defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1830" stop-opacity="0"/><stop offset="1" stop-color="#0A1226"/></linearGradient><radialGradient id="g8"><stop offset="0" stop-color="#FFCE27" stop-opacity=".9"/><stop offset=".55" stop-color="#FFCE27" stop-opacity=".25"/><stop offset="1" stop-color="#FFCE27" stop-opacity="0"/></radialGradient></defs>`;
+ const stepCol='#1D4590';
+ for(let k=0;k<6;k++){const x=-60+k*250,y=1560-k*270;S1.steps.push({x,y});
+  s+=`<g class="step" data-k="${k}">${box(x,y,250,2400,300,stepCol,{edge:'#FFCE27'})}</g>`;}
+ // digit 7 on step 1, digit 8 on step 2
+ const dpos=k=>({x:S1.steps[k].x+12+0.42*300*DX,y:S1.steps[k].y+0.42*300*DY-SEG.H});
+ const p7=dpos(1),p8=dpos(2);S1.p7=p7;S1.p8=p8;
+ s+=`<g id="d7" transform="translate(${p7.x},${p7.y})">${['a','b','c'].map(q=>`<g class="d7s">${segExtrude(q,'#9DBDF0','#3C5E9E')}</g>`).join('')}</g>`;
+ s+=`<g id="d8glow" transform="translate(${p8.x+115},${p8.y+210})"><ellipse rx="300" ry="340" fill="url(#g8)" opacity="0" id="d8g"/></g>`;
+ s+=`<g id="d8" transform="translate(${p8.x},${p8.y})">${['a','b','c','d','e','f','g'].map(q=>`<g class="d8s" data-s="${q}">${segExtrude(q,'#FFCE27','#B8860B')}</g>`).join('')}</g>`;
+ s+=`<rect x="-200" y="1500" width="1500" height="500" fill="url(#fl)"/>`;
+ $('s1svg').innerHTML=s;
+
+ // ---------- S2 ----------
+ seed=8;s='';for(let i=0;i<22;i++){s+=`<rect class="fp" data-x="${rnd()*1080}" data-y="${rnd()*1920}" data-k="${.1+rnd()*.3}" x="-12" y="-12" width="${10+rnd()*26}" height="${10+rnd()*26}" fill="#fff" opacity="${.05+rnd()*.08}"/>`;}
+ $('s2bg').innerHTML=`<ellipse cx="560" cy="1320" rx="430" ry="60" fill="#0B2A5C" opacity=".35" id="s2sh"/>`+s;
+ const labels=[['শেখা','LEARNING'],['বোঝা','UNDERSTANDING'],['অনুশীলন','PRACTICE'],['শৃঙ্খলা','DISCIPLINE'],['প্রস্তুতি','PREPARATION']];
+ const BW=214,BH=200,BD=170;
+ const home=[[180,1100],[394,1100],[608,1100],[287,900],[501,900]];
+ const flo=[[90,700],[700,620],[420,860],[150,1100],[700,1060]];
+ window.BLK={home,flo,BW,BH};
+ const bcol=['#FFFFFF','#FFFFFF','#FFFFFF','#FFCE27','#FFCE27'];
+ s='';
+ // draw order: bottom row then top row
+ labels.forEach((L,i)=>{const col=i<3?'#F4F8FF':'#FFCE27';
+  const inner=`<text x="${BW/2}" y="${BH/2+8}" text-anchor="middle" font-family="Hind" font-weight="700" font-size="50" fill="#101C35">${L[0]}</text>
+   <text x="${BW/2}" y="${BH/2+50}" text-anchor="middle" font-family="Mont" font-weight="700" font-size="${L[1].length>10?17:21}" letter-spacing="2" fill="${i<3?'#1F65AD':'#6B4E00'}">${L[1]}</text>`;
+  s+=`<g class="blk" id="blk${i}">${box(0,0,BW,BH,BD,col,{inner})}<rect x="0" y="0" width="${BW}" height="${BH}" fill="none" stroke="${i<3?'#C9D9F2':'#E0B000'}" stroke-width="3"/></g>`;});
+ s+=`<g id="s2ring"><ellipse cx="560" cy="1300" rx="10" ry="3" fill="none" stroke="#FFCE27" stroke-width="5" opacity="0"/></g>`;
+ $('s2svg').innerHTML=s;
+
+ // ---------- S3 background (isometric grid + floating cubes) ----------
+ s='<g opacity=".09" stroke="#fff" stroke-width="2">';
+ for(let i=-20;i<30;i++){s+=`<line x1="${i*90}" y1="0" x2="${i*90+1920*0.7}" y2="1920"/><line x1="${i*90}" y1="0" x2="${i*90-1920*0.7}" y2="1920"/>`;}
+ s+='</g>';seed=12;
+ for(let i=0;i<9;i++){const x=rnd()*1080,y=rnd()*1920,z=20+rnd()*40;s+=`<g class="fc" data-x="${x}" data-y="${y}" data-k="${.3+rnd()*.6}" opacity="${.12+rnd()*.15}">${box(-z/2,-z/2,z,z,z,'#9CC3F5')}</g>`;}
+ $('s3bg').innerHTML=s;
+ // ---------- A1 : 20 students ----------
+ s=`<circle cx="540" cy="880" r="430" fill="#FFCE27" opacity="0" id="a1spot"/>`;
+ s+=`<g id="a1lines" stroke="#FFCE27" stroke-width="3" fill="none" opacity=".75">`;
+ const studs=[];for(let r=0;r<4;r++)for(let q=0;q<5;q++)studs.push([540+(q-2)*156,710+r*150]);
+ studs.forEach(([x,y],i)=>{s+=`<path class="ln" d="M540,560 Q${(540+x)/2},${(560+y)/2-40} ${x},${y-38}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>`});
+ s+=`</g>`;
+ studs.forEach(([x,y],i)=>{s+=`<g class="st" transform="translate(${x},${y})"><g class="sti"><circle r="27" cy="-10" fill="#fff"/><path d="M-44,62 Q-44,22 0,22 Q44,22 44,62 Z" fill="#fff"/></g></g>`});
+ s+=`<g id="a1m" transform="translate(540,480)"><g id="a1mi"><circle r="92" fill="#FFCE27" opacity=".22"/><circle r="40" cy="-22" fill="#FFCE27"/><path d="M-62,70 Q-62,26 0,26 Q62,26 62,70 Z" fill="#FFCE27"/>
+  <polygon points="0,-92 56,-70 0,-48 -56,-70" fill="#101C35"/><rect x="-26" y="-64" width="52" height="18" fill="#101C35"/><path d="M50,-72 v34" stroke="#101C35" stroke-width="5"/><circle cx="50" cy="-36" r="7" fill="#101C35"/></g></g>`;
+ $('a1svg').innerHTML=s;window.STUDS=studs;
+ // ---------- A2 : mentors (cap, books, symbols, stethoscope) ----------
+ const sym=['π','√x','Σ','∫','x²','Δ','∞','÷'];
+ s=`<circle cx="540" cy="850" r="300" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="3" stroke-dasharray="6 14" id="a2orb"/>`;
+ s+=`<g id="a2sym">${sym.map((q,i)=>`<text class="sy" data-i="${i}" text-anchor="middle" font-family="Inter,DejaVu Sans" font-weight="700" font-size="${44+(i%3)*10}" fill="${i%2?'#FFCE27':'#fff'}">${q}</text>`).join('')}</g>`;
+ // books
+ s+=`<g id="a2books">${box(150,1010,250,52,120,'#FFCE27')}${box(166,958,222,52,110,'#FFFFFF')}${box(140,906,240,52,115,'#5B97E0')}</g>`;
+ // stethoscope (line art)
+ s+=`<g id="a2steth" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round">
+  <path class="dr" d="M700,860 C700,980 790,1010 830,960 C860,925 850,890 850,890" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+  <path class="dr" d="M700,860 v-40 M760,860 v-40" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+  <path class="dr" d="M700,860 Q730,900 760,860" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+  <circle cx="850" cy="870" r="26" stroke="#FFCE27" fill="#101C35"/></g>`;
+ // graduation cap 2.5D
+ s+=`<g id="a2cap" transform="translate(540,800)">
+  <ellipse cx="0" cy="190" rx="170" ry="26" fill="#0B2A5C" opacity=".45"/>
+  <path d="M-120,10 L-120,110 Q0,170 120,110 L120,10 Z" fill="#101C35"/>
+  <path d="M-120,10 Q0,60 120,10" stroke="#2B4F8F" stroke-width="6" fill="none"/>
+  <polygon points="0,-120 250,0 0,110 -250,0" fill="#183A78"/>
+  <polygon points="0,-134 250,-14 0,96 -250,-14" fill="#1F4FA0"/>
+  <polygon points="0,-134 250,-14 0,96 -250,-14" fill="none" stroke="#FFCE27" stroke-width="4" opacity=".7"/>
+  <circle cx="0" cy="-20" r="16" fill="#FFCE27"/>
+  <g id="a2tas"><path d="M0,-20 L170,40 L170,150" stroke="#FFCE27" stroke-width="8" fill="none" stroke-linejoin="round"/><path d="M158,150 h24 l8,60 h-40z" fill="#FFCE27"/></g></g>`;
+ $('a2svg').innerHTML=s;
+ // ---------- A3 : exam paper ----------
+ s=`<g id="a3bk">${box(110,1080,230,46,110,'#5B97E0')}${box(130,1034,200,46,100,'#FFFFFF')}</g>`;
+ s+=`<g id="a3fm" font-family="Inter,DejaVu Sans" font-weight="700" fill="#fff">
+  ${[['a² + b² = c²',90,560],['½ × b × h',760,520],['x + y = 12',800,1060],['¾',120,820],['π r²',860,780]].map(([q,x,y],i)=>`<text class="fm" data-x="${x}" data-y="${y}" font-size="${i==3?70:44}" ${i%2?'fill="#FFCE27"':''}>${q}</text>`).join('')}</g>`;
+ s+=`<g id="a3paper" transform="translate(540,830) rotate(-4)">
+  <rect x="-238" y="-318" width="476" height="636" rx="18" fill="#0B2A5C" opacity=".35" transform="translate(16,20)"/>
+  <rect x="-238" y="-318" width="476" height="636" rx="18" fill="#fff"/>
+  <rect x="-238" y="-318" width="476" height="96" rx="18" fill="#1F65AD"/><rect x="-238" y="-240" width="476" height="18" fill="#1F65AD"/>
+  <text x="0" y="-256" text-anchor="middle" font-family="Hind" font-weight="700" font-size="44" fill="#fff">জুনিয়র বৃত্তি</text>
+  ${[0,1,2,3,4,5].map(i=>`<g class="row"><circle cx="-190" cy="${-170+i*78}" r="11" fill="#C7D6EC"/><rect class="bar" x="-160" y="${-182+i*78}" width="${[300,250,320,220,290,180][i]}" height="22" rx="11" fill="#D9E4F4"/>
+   <path class="tk" d="M${165},${-172+i*78} l14,14 l26,-30" stroke="#1FA463" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>`).join('')}
+ </g>`;
+ s+=`<g id="a3medal" transform="translate(780,1080)">
+  <path d="M-40,-20 L-70,90 L-30,70 L-10,110 L10,0Z" fill="#1F65AD"/><path d="M40,-20 L70,90 L30,70 L10,110 L-10,0Z" fill="#163F82"/>
+  <circle r="78" fill="#FFCE27"/><circle r="60" fill="none" stroke="#B8860B" stroke-width="5"/>
+  <polygon points="${[...Array(10)].map((_,i)=>{const a=(-90+i*36)*Math.PI/180,r=i%2?20:44;return`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)}`}).join(' ')}" fill="#fff"/></g>`;
+ $('a3svg').innerHTML=s;
+
+ // ---------- S4 pathway ----------
+ seed=31;let far='',mid='';
+ for(let i=0;i<34;i++){const x=rnd()*1080,y=rnd()*4200-2200,r=10+rnd()*30;
+  far+=`<g class="px" data-x="${x}" data-y="${y}" data-k=".25"><polygon points="${hexPts(r)}" fill="none" stroke="#4C7FD0" stroke-width="2" opacity="${.2+rnd()*.3}"/></g>`;}
+ for(let i=0;i<20;i++){const x=rnd()*1080,y=rnd()*4200-2200,z=18+rnd()*34;
+  mid+=`<g class="px" data-x="${x}" data-y="${y}" data-k=".6" opacity="${.25+rnd()*.3}">${rnd()<.5?box(-z/2,-z/2,z,z,z,'#2F64B8'):`<circle r="${z/6}" fill="#FFCE27"/>`}</g>`;}
+ $('s4far').innerHTML=far;$('s4mid').innerHTML=mid;
+ // path points (world coords). Starts on foundation, zig-zags upward.
+ const pts=[[540,1340]];for(let i=1;i<=11;i++){pts.push([i%2?330:750,1340-i*250]);}
+ pts.push([540,1340-12*250+80]);
+ window.PATH=pts;
+ let d=`M${pts[0][0]},${pts[0][1]}`;for(let i=1;i<pts.length;i++){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];d+=` C${x0},${y0-130} ${x1},${y1+130} ${x1},${y1}`;}
+ s=`<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter></defs>`;
+ s+=`<g id="s4found">${[[290,1420],[455,1420],[620,1420],[372,1300],[537,1300]].map(([x,y],i)=>box(x-60,y,165,120,120,i<3?'#F4F8FF':'#FFCE27')+`<rect x="${x-60}" y="${y}" width="165" height="120" fill="none" stroke="${i<3?'#B9CCEA':'#D9A800'}" stroke-width="4"/>`).join('')}</g>`;
+ s+=`<path id="pglow" d="${d}" stroke="#FFCE27" stroke-width="46" fill="none" filter="url(#gl)" opacity=".55" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" stroke-linecap="round"/>`;
+ s+=`<path id="pcore" d="${d}" stroke="#FFE27A" stroke-width="16" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" stroke-linecap="round"/>`;
+ s+=pts.slice(1,-1).map(([x,y],i)=>`<g class="tile" data-i="${i}" transform="translate(${x},${y})"><g class="ti">${box(-85,-10,170,26,120,'#FFCE27')}</g></g>`).join('');
+ s+=`<g id="orb"><circle r="46" fill="#FFCE27" opacity=".35" filter="url(#gl)"/><circle r="18" fill="#fff"/></g>`;
+ $('s4svg').innerHTML=s;
+
+ // ---------- logo hexagon ----------
+ $('hexsvg').innerHTML=`
+  <g id="hxr"><polygon points="${hexPts(410)}" fill="none" stroke="#FFCE27" stroke-width="6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="hxo"/>
+  <g id="hxl" stroke="#FFCE27" stroke-width="4" opacity=".7">${[30,150,270].map(a=>`<line x1="0" y1="0" x2="${(410*Math.cos(a*Math.PI/180)).toFixed(1)}" y2="${(410*Math.sin(a*Math.PI/180)).toFixed(1)}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>`).join('')}</g></g>
+  <polygon id="hxw" points="${hexPts(380)}" fill="#fff"/>`;
+
+ // ---------- S6 background accents ----------
+ s='';
+ s+=`<g id="b6a" opacity=".5"><polygon points="${hexPts(300)}" transform="translate(980,180)" fill="none" stroke="#FFCE27" stroke-width="3"/><polygon points="${hexPts(220)}" transform="translate(980,180)" fill="none" stroke="#FFCE27" stroke-width="2" opacity=".5"/></g>`;
+ s+=`<g id="b6b" opacity=".45"><polygon points="${hexPts(260)}" transform="translate(70,1780)" fill="none" stroke="#FFCE27" stroke-width="3"/></g>`;
+ s+=`<polygon points="0,1920 0,1560 380,1920" fill="#FFCE27" opacity=".1"/><polygon points="1080,0 1080,420 640,0" fill="#1748B5" opacity=".5"/>`;
+ seed=55;for(let i=0;i<16;i++){const x=rnd()*1080,y=rnd()*1920;s+=`<circle class="dt" data-x="${x}" data-y="${y}" r="${2+rnd()*4}" fill="#FFCE27" opacity="${.15+rnd()*.3}"/>`;}
+ s+=`<g opacity=".12">${box(860,1480,90,90,90,'#9CC3F5')}${box(60,620,60,60,60,'#9CC3F5')}</g>`;
+ $('s6bg').innerHTML=s;
+
+ ['s1q1','s1q2','s2t1','s2t2','a1l1','a2t','a3t','s4t','s4t2','f6','f9'].forEach(i=>prepKT($(i)));
+ // wipe bars
+ $('wipe').innerHTML=[...Array(8)].map((_,i)=>`<div class="wb" style="position:absolute;top:0;bottom:0;left:${i*135}px;width:136px;background:${i%2?'#FFCE27':'#101C35'}"></div>`).join('');
+}
+
+// ================= per-frame =================
+function wipe(t,t0){ // geometric bar wipe, covers at t0+.35, uncovers by t0+.8
+ const on=t>=t0&&t<t0+.85;$('wipe').style.display=on?'block':'none';if(!on)return;
+ $('wipe').querySelectorAll('.wb').forEach((b,i)=>{const a=P(t,t0+i*.025,.3,E.io),z=P(t,t0+.42+i*.025,.3,E.io);
+  b.style.transformOrigin=z>0?'50% 0%':'50% 100%';b.style.transform=`scaleY(${z>0?1-z:a})`;});
+}
+const NUM='০১২৩৪৫৬৭৮৯';const bn=n=>String(n).split('').map(d=>NUM[d]).join('');
+
+function seek(t){
+ // ===== S1 THE BIG QUESTION (0 -> c(5.3)) =====
+ if(show('s1',t,0,c(5.35))){
+  // camera: start low, rise to the "8"
+  const cu=P(t,.9,3.6,E.sio);
+  const camY=lerp(150,-10,cu), camS=lerp(1.0,1.14,cu);
+  $('s1cam').style.transformOrigin=`${S1.p8.x+115}px ${S1.p8.y+200}px`;
+  const ex=P(t,c(4.85),.55,E.in);
+  st('s1cam',{y:camY+ex*700,s:camS*(1+ex*.15)});
+  document.querySelectorAll('#s1far .fp').forEach(e=>{const k=+e.dataset.k;sa(e,'transform',`translate(${e.dataset.x},${(+e.dataset.y+camY*k+ex*900*k)})`)});
+  document.querySelectorAll('#s1svg .step').forEach(g=>{const k=+g.dataset.k;const p=P(t,.0+k*.12,.9,E.out5);
+   const br=ex*(k%2?1:-1);
+   sa(g,'transform',`translate(${br*160*(k+1)*.4},${(1-p)*900 + ex*-200*k})`);g.style.opacity=cl(p*2)*(1-ex);});
+  // digit 7
+  document.querySelectorAll('#d7 .d7s').forEach((g,i)=>{const p=P(t,.35+i*.08,.5,E.back);g.style.transformBox='fill-box';g.style.transformOrigin='center';g.style.transform=`scale(${p})`;g.style.opacity=cl((t-.35-i*.08)*5);});
+  $('d7').style.opacity=lerp(1,.45,P(t,1.6,.8))*(1-ex);
+  // digit 8: a,b,c fly up from 7, others assemble with light
+  const off={x:S1.p7.x-S1.p8.x,y:S1.p7.y-S1.p8.y};
+  document.querySelectorAll('#d8 .d8s').forEach(g=>{const q=g.dataset.s;const i='abcdefg'.indexOf(q);
+   if('abc'.includes(q)){const p=P(t,1.05+i*.1,.75,E.io);g.style.transform=`translate(${(1-p)*off.x}px,${(1-p)*off.y}px)`;g.style.opacity=cl((t-1.05-i*.1)*8);}
+   else{const p=P(t,1.55+(i-3)*.09,.5,E.back);g.style.transformBox='fill-box';g.style.transformOrigin='center';g.style.transform=`scale(${p})`;g.style.opacity=cl((t-1.55-(i-3)*.09)*6);}});
+  $('d8').style.opacity=1-ex;
+  sa('d8g','opacity',(P(t,1.8,.8)*.55*(1+.15*Math.sin(t*3)))*(1-ex));
+  st('s1light',{o:.6+.4*P(t,1.2,1.5)});
+  kin('s1q1',t,.15,{stg:.09,out:c(2.25)});
+  kin('s1q2',t,c(2.55),{stg:.08,out:c(4.75)});
+ }
+ // ===== S2 FOUNDATION (c(4.95) -> c(11.0)) =====
+ if(show('s2',t,c(4.95),c(11.05))){
+  const en=P(t,c(4.95),.5);$('s2').style.opacity=en;
+  document.querySelectorAll('#s2bg .fp').forEach(e=>{sa(e,'transform',`translate(${e.dataset.x},${(+e.dataset.y - t*60*e.dataset.k)%1920+1920*((+e.dataset.y - t*60*e.dataset.k)<0)})`)});
+  kin('s2t1',t,c(5.4),{stg:.12});
+  kin('s2t2',t,c(6.3),{stg:.1});
+  const land=[7.15,7.7,8.25,8.8,9.35].map(c);
+  BLK.home.forEach((h,i)=>{
+   const f=BLK.flo[i];const ent=P(t,c(4.95)+i*.08,.8,E.out5);
+   const bob=Math.sin(t*1.6+i*1.3)*14;
+   const fx=f[0], fy=f[1]+bob+(1-ent)*900;
+   const p=P(t,land[i]-.45,.45,E.in);           // drop into place
+   const x=lerp(fx,h[0],E.io(cl((t-land[i]+.6)/.6))), y=lerp(fy,h[1],p);
+   const rot=lerp(Math.sin(i*2.1)*8,0,cl((t-land[i]+.6)/.6));
+   const sq=t>land[i]&&t<land[i]+.18?1-.04*Math.sin((t-land[i])/.18*Math.PI):1;
+   sa('blk'+i,'transform',`translate(${x},${y}) rotate(${rot} ${BLK.BW/2} ${BLK.BH/2}) scale(1,${sq})`);
+  });
+  // impact ring at final landing + glow
+  const rg=cl((t-c(9.35))/.7);const ring=$('s2ring').firstElementChild;
+  sa(ring,'rx',30+rg*460);sa(ring,'ry',8+rg*80);sa(ring,'opacity',rg>0&&rg<1?(1-rg):0);
+  st('s2tag',{y:(1-P(t,c(9.7),.5,E.back))*120,o:cl((t-c(9.7))*4)});
+  const cm=P(t,c(9.4),1.4,E.sio);$('s2cam').style.transformOrigin='540px 1100px';st('s2cam',{s:1+cm*.04});
+  const ex=P(t,c(10.6),.3,E.in);$('s2').style.opacity=en*(1-ex*.0);
+ }
+ wipe(t,c(10.55));
+ // ===== S3 ADVANTAGES (c(10.95) -> c(22.95)) =====
+ if(show('s3',t,c(10.95),c(22.95))){
+  document.querySelectorAll('#s3bg .fc').forEach(e=>{const k=+e.dataset.k;let y=(+e.dataset.y-t*40*k)%1920;if(y<0)y+=1920;sa(e,'transform',`translate(${e.dataset.x},${y}) rotate(${t*10*k})`)});
+  st('bug',{y:(1-P(t,c(11.3),.6,E.back))*-200,o:cl((t-c(11.3))*4)});
+  const A1=t<c(16.55),A2=t>=c(16.55)&&t<c(19.75),A3=t>=c(19.75);
+  $('a1').style.display=A1?'block':'none';$('a2').style.display=A2?'block':'none';$('a3').style.display=A3?'block':'none';
+  $('idxn').textContent=A1?'01':A2?'02':'03';
+  const ib=A1?c(11.4):A2?c(16.6):c(19.8);st('idx',{x:(1-P(t,ib,.5,E.out5))*-200,o:cl((t-ib)*4)});
+  if(A1){
+   STUDS.forEach((_,i)=>{});
+   document.querySelectorAll('#a1svg .st').forEach((g,i)=>{const r=Math.floor(i/5),q=i%5;const a=c(11.45)+(r+q)*.09;const p=P(t,a,.5,E.back);
+    const hi=P(t,c(15.0)+i*.02,.4);const sti=g.firstElementChild;sti.style.transformBox='fill-box';sti.style.transformOrigin='center bottom';sti.style.transform=`scale(${p})`;sti.style.opacity=cl((t-a)*5);
+    sti.querySelectorAll('*').forEach(e=>sa(e,'fill',hi>0?`rgb(255,${Math.round(255-49*hi)},${Math.round(255-216*hi)})`:'#fff'));});
+   document.querySelectorAll('#a1lines .ln').forEach((l,i)=>{l.style.strokeDashoffset=1-P(t,c(13.0)+i*.035,.45,E.io)});
+   const m=P(t,c(11.3),.6,E.back);$('a1mi').style.transformBox='fill-box';$('a1mi').style.transformOrigin='center';$('a1mi').style.transform=`scale(${m}) translateY(${Math.sin(t*2)*4}px)`;
+   sa('a1spot','opacity',P(t,c(14.9),.6)*.1*(1+.3*Math.sin(t*4)));
+   kin('a1l1',t,c(13.55),{stg:.08});
+   const n=P(t,c(14.85),.6);st('a1l2',{o:cl((t-c(14.85))*4),s:lerp(.6,1,P(t,c(14.85),.55,E.back))});
+   $('a1n').textContent=bn(Math.round(n*20));
+   const ex=P(t,c(16.25),.3,E.in);$('a1').style.opacity=1-ex;
+  }
+  if(A2){
+   const capP=P(t,c(16.6),.8,E.back);sa('a2cap','transform',`translate(540,${800+(1-capP)*300+Math.sin(t*1.8)*8}) scale(${lerp(.5,1,capP)})`);$('a2cap').style.opacity=cl((t-c(16.6))*4);
+   sa('a2tas','transform',`rotate(${Math.sin(t*3)*4} 0 -20)`);
+   document.querySelectorAll('#a2sym .sy').forEach((e,i)=>{const a=i/8*Math.PI*2+t*.35,r=300*P(t,c(16.8)+i*.05,.7,E.out5);
+    sa(e,'x',540+Math.cos(a)*r);sa(e,'y',850+Math.sin(a)*r*.55+15);sa(e,'opacity',cl((t-c(16.8)-i*.05)*3));});
+   sa('a2orb','opacity',P(t,c(16.8),.6));
+   const bk=P(t,c(17.0),.6,E.back);sa('a2books','transform',`translate(${(1-bk)*-400},0)`);
+   document.querySelectorAll('#a2steth .dr').forEach((p,i)=>p.style.strokeDashoffset=1-P(t,c(17.2)+i*.15,.6,E.io));
+   sa('a2steth','opacity',cl((t-c(17.2))*4));
+   st('a2p1',{x:(1-P(t,c(16.85),.5,E.back))*-500,y:Math.sin(t*2)*6});st('a2p2',{x:(1-P(t,c(17.45),.5,E.back))*500,y:Math.sin(t*2+1)*6});
+   kin('a2t',t,c(16.85),{stg:.09});
+   const ex=P(t,c(19.45),.3,E.in);$('a2').style.opacity=1-ex;
+  }
+  if(A3){
+   const pp=P(t,c(19.8),.7,E.back);sa('a3paper','transform',`translate(540,${830+(1-pp)*700}) rotate(${lerp(10,-4,pp)})`);
+   document.querySelectorAll('#a3paper .row').forEach((r,i)=>{const a=c(20.3)+i*.16;const b=r.querySelector('.bar');b.style.transformBox='fill-box';b.style.transform=`scaleX(${P(t,a,.35)})`;
+    r.querySelector('.tk').style.strokeDashoffset=1-P(t,a+.25,.3,E.io);});
+   document.querySelectorAll('#a3fm .fm').forEach((e,i)=>{const p=P(t,c(20.0)+i*.12,.6,E.out5);sa(e,'x',+e.dataset.x);sa(e,'y',+e.dataset.y+(1-p)*60+Math.sin(t*1.5+i)*10);sa(e,'opacity',p*.95);});
+   const bk=P(t,c(20.2),.6,E.back);sa('a3bk','transform',`translate(${(1-bk)*-400},0)`);
+   const md=P(t,c(21.6),.6,E.back);sa('a3medal','transform',`translate(780,1080) scale(${md}) rotate(${(1-md)*-90+Math.sin(t*2)*3})`);
+   kin('a3t',t,c(20.45),{stg:.1});
+  }
+ }
+ wipe(t,c(16.2));wipe(t,c(19.4));
+ // ===== S4 PATHWAY (c(22.55) -> c(29.7)) =====
+ if(show('s4',t,c(22.55),c(29.75))){
+  const en=P(t,c(22.55),.6);$('s4').style.opacity=en;
+  const pr=P(t,c(23.0),4.3,E.sio);                     // path progress
+  const pg=$('pcore');const L=pg.getTotalLength();
+  pg.style.strokeDashoffset=1-pr;$('pglow').style.strokeDashoffset=1-pr;
+  const pt=pg.getPointAtLength(L*pr);
+  sa('orb','transform',`translate(${pt.x},${pt.y}) scale(${1+.15*Math.sin(t*8)})`);sa('orb','opacity',pr>0&&pr<.995?1:0);
+  // camera follows orb (keeps it ~62% down the screen), then settles
+  const camY=Math.max(0,1190-pt.y);
+  st('s4cam',{y:camY});
+  document.querySelectorAll('#s4far .px,#s4mid .px').forEach(e=>{const k=+e.dataset.k;sa(e,'transform',`translate(${e.dataset.x},${+e.dataset.y+camY*k+1200*(1-k)*0})`)});
+  // foundation blocks rise in, then tiles light up as orb passes
+  const fd=P(t,c(22.6),.7,E.back);sa('s4found','transform',`translate(0,${(1-fd)*300})`);$('s4found').style.opacity=fd;
+  document.querySelectorAll('#s4svg .tile').forEach((g,i)=>{const n=PATH.length-1;const ti=(i+1)/n;const a=cl((pr-ti+.06)/.06);
+   const ti2=g.firstElementChild;ti2.style.transformBox='fill-box';ti2.style.transformOrigin='center';ti2.style.transform=`scale(${E.back(a)})`;ti2.style.opacity=a;});
+  kin('s4t',t,c(23.1),{stg:.09,out:c(27.25)});
+  kin('s4t2',t,c(26.7),{stg:.05,dy:30,out:c(27.35)});
+  // fade path world as hexagon builds
+  const fo=P(t,c(27.6),.6);$('s4cam').style.opacity=1-fo*.85;
+ }
+ // ===== HEX / LOGO (brand reveal c(27.2) -> final) =====
+ const hexOn=t>=c(27.2);$('hex').style.display=hexOn?'block':'none';
+ if(hexOn){
+  const ho=P(t,c(27.2),.9,E.io);$('hxo').style.strokeDashoffset=1-ho;
+  $('hxl').querySelectorAll('line').forEach((l,i)=>l.style.strokeDashoffset=1-P(t,c(27.4)+i*.1,.6,E.io));
+  const w=P(t,c(27.75),.6,E.back);sa('hxw','transform',`scale(${w})`);
+  const lg=P(t,c(28.0),.6,E.out);st('hexlogo',{o:lg,s:lerp(.94,1,lg)});
+  sa('hxr','transform',`rotate(${(t-c(27.2))*6})`);
+  sa('hxl','opacity',.7*(1-P(t,c(28.1),.5)));
+  // move to final position (radius 420 -> ~165, centre y 860 -> 335)
+  const mv=P(t,c(29.55),.85,E.io);
+  const sc=lerp(1,.4,mv);
+  st('hex',{x:0,y:lerp(0,335-860,mv),s:sc});
+ }
+ // ===== S6 FINAL ADMISSION (c(29.5) -> end) =====
+ if(show('s6',t,c(29.5),99)){
+  const bg=P(t,c(29.5),.7);$('s6').style.clipPath=`circle(${lerp(0,1300,E.io(bg))}px at 540px 860px)`;
+  sa('b6a','transform',`rotate(${t*4} 980 180)`);sa('b6b','transform',`rotate(${-t*3} 70 1780)`);
+  document.querySelectorAll('#s6bg .dt').forEach((e,i)=>{sa(e,'transform',`translate(${e.dataset.x},${+e.dataset.y+Math.sin(t*.8+i)*12})`)});
+  const f1=P(t,c(30.0),.9);st('f1',{o:f1});$('f1').style.letterSpacing=lerp(22,9,f1)+'px';
+  const f2=P(t,c(29.85),.6,E.back);st('f2',{s:lerp(.7,1,f2),o:cl((t-c(29.85))*5),y:(1-f2)*40});
+  const f3=P(t,c(31.05),.5,E.out5);st('f3',{o:f3,clip:`inset(0 ${(1-f3)*50}% 0 ${(1-f3)*50}%)`});
+  const f4=P(t,c(32.1),.5,E.back);st('f4',{s:f4,o:cl((t-c(32.1))*5)});
+  const f5=P(t,c(34.4),.55,E.back);st('f5',{s:lerp(1.6,1,f5),o:cl((t-c(34.4))*6),r:lerp(-8,-2,f5)});
+  kin('f6',t,c(35.65),{stg:.05,dy:30});
+  const f7=P(t,c(35.85),.6,E.back);st('f7',{s:lerp(.7,1,f7)*(t>c(36.6)?1+.012*Math.sin((t-c(36.6))*4):1),o:cl((t-c(35.85))*5)});
+  const ring=(t-c(36.5))%2.2;st('f7ic',{r:ring>0&&ring<.6&&t>c(36.5)?Math.sin(ring*50)*10*(1-ring/.6):0});
+  $('f7sh').style.left=lerp(-200,1000,P(t,c(38.6),1.0,E.io))+'px';
+  const f8=P(t,c(36.6),.55,E.out5);st('f8',{y:(1-f8)*60,o:f8});
+  kin('f9',t,c(37.3),{stg:.1,dy:40});
+ }
+}
+build();window.seek=seek;window.DUR=DUR;
+// Reel cover: ?cover=1  (key content kept inside the 4:5 grid-crop safe area)
+function cover(){
+ seek(4.1);
+ $('s1q2').style.display='none';
+ const q1=$('s1q1');q1.querySelectorAll('.w').forEach(w=>st(w,{o:1,y:0,blur:0}));
+ q1.style.top='1060px';q1.style.fontSize='112px';
+ const ov=document.createElement('div');ov.innerHTML=`
+  <div class="abs" style="left:0;right:0;top:960px;height:960px;background:linear-gradient(180deg,rgba(16,28,53,0),rgba(16,28,53,.92) 30%,#101C35)"></div>
+  <div class="abs cx" style="top:300px"><span class="pill" style="background:#fff;padding:10px 36px 10px 18px;box-shadow:0 14px 40px rgba(5,12,30,.4)"><img src="assets/logo.png" style="height:130px"><span class="body" style="color:#1F65AD;font-size:46px">স্পৃহা এডুকেশন কেয়ার</span></span></div>
+  <div class="abs cx" style="top:1360px"><span style="display:inline-block;background:#FFCE27;color:#101C35;font-family:Disp;font-weight:800;font-size:76px;line-height:1.2;padding:4px 50px 0;border-radius:22px">ভর্তি চলছে</span></div>
+  <div class="abs cx" style="top:1490px;font-family:Mont;font-weight:800;font-size:40px;letter-spacing:3px;white-space:nowrap">CLASS 8 NEW BATCH • JANUARY 2027</div>`;
+ ov.className='layer';$('s1').appendChild(ov);$('s1').appendChild(q1);
+}
+const q=new URLSearchParams(location.search);
+if(q.has('t'))document.fonts.ready.then(()=>seek(+q.get('t')));
+if(q.has('cover'))document.fonts.ready.then(cover);
+</script>
+</body></html>
