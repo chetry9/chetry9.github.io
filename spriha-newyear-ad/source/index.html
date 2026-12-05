@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><title>Spriha New Year Ad</title>
+<!--
+  SPRIHA EDUCATION CARE — New Year 2027 / Class 8 admission reel (1080x1920, 30 fps)
+  seek(t) renders the frame at video time t. Cue times are VO-time wrapped in c() (VO starts at OFF).
+  ?t=12.3 previews a frame, ?cover=1 renders the Reel cover.
+-->
+<style>
+@font-face{font-family:Disp;src:url(fonts/baloo-da-2-bengali-800-normal.woff2);font-weight:800}
+@font-face{font-family:Hind;src:url(fonts/hind-siliguri-bengali-600-normal.woff2);font-weight:600}
+@font-face{font-family:Hind;src:url(fonts/hind-siliguri-bengali-700-normal.woff2);font-weight:700}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2);font-weight:700}
+:root{--royal:#1F65AD;--royal2:#1748B5;--yellow:#FFCE27;--navy:#101C35}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Inter,Hind,sans-serif;
+ background:radial-gradient(ellipse 120% 70% at 50% 30%,#1C3F86 0%,#13285A 45%,#0B142A 100%)}
+.layer{position:absolute;inset:0}
+.abs{position:absolute}
+.cx{left:0;right:0;text-align:center}
+svg{position:absolute;left:0;top:0;overflow:visible}
+.disp{font-family:Mont,Disp;font-weight:800;line-height:1.17}
+.body{font-family:Inter,Hind;font-weight:700}
+.w{display:inline-block;white-space:pre}
+.y{color:var(--yellow)}
+.pill{display:inline-flex;align-items:center;gap:16px;border-radius:999px;padding:12px 34px}
+.shadow{text-shadow:0 6px 30px rgba(5,12,30,.6)}
+.hide{display:none}
+</style></head>
+<body><div id="stage">
+ <svg width="1080" height="1920" id="sky"></svg>
+ <svg width="1080" height="1920" id="fw"></svg>
+
+ <!-- S1/S2 : countdown 2026 -> 2027 -->
+ <div class="layer" id="s1">
+  <svg width="1080" height="1920" id="clock"></svg>
+  <div class="layer" id="yearL"><svg width="1080" height="1920" id="year"></svg></div>
+  <div class="abs cx disp shadow" id="t1" style="top:1150px;font-size:96px"><span class="y">২০২৬</span> শেষ হতে চলেছে…</div>
+  <div class="abs cx disp shadow" id="t2" style="top:1130px;font-size:100px">নতুন বছর মানেই<br><span class="y">নতুন ক্লাস!</span></div>
+ </div>
+
+ <!-- S3/S4 : planner -->
+ <div class="layer hide" id="s3">
+  <div class="abs cx disp shadow" id="t3" style="top:285px;font-size:76px">নতুন বছরের শুরুটা হোক<br><span class="y">সঠিক প্রস্তুতিতে</span></div>
+  <div class="abs cx disp shadow" id="t4" style="top:285px;font-size:80px"><span class="y">Class 8</span>-এর ভিত গড়ার<br>এখনই সময়!</div>
+  <div class="abs cx disp shadow" id="t5" style="top:300px;font-size:84px">স্পৃহা এডুকেশন কেয়ারে</div>
+  <div class="abs" id="book" style="left:120px;top:560px;width:840px;height:900px">
+   <svg width="840" height="900" id="booksvg"></svg>
+   <div class="abs" id="pg" style="left:30px;top:70px;width:780px;height:800px;transform-origin:50% 0%">
+    <div class="abs" style="inset:0;background:#FDFBF4;border-radius:10px;box-shadow:0 2px 0 #E4DED0"></div>
+    <svg width="780" height="800" id="lines"></svg>
+    <!-- page A -->
+    <div class="layer" id="pa">
+     <div class="abs" id="pah" style="left:60px;top:70px;font-family:Disp;font-weight:800;font-size:76px;color:var(--navy)">২০২৭-এর লক্ষ্য</div>
+     <div class="abs" id="pahl" style="left:52px;top:150px;width:470px;height:26px;background:var(--yellow);opacity:.75;border-radius:6px;transform-origin:left"></div>
+     <div class="abs" id="pa1" style="left:70px;top:260px;font-family:Hind;font-weight:700;font-size:54px;color:#33415C">✦ সঠিক প্রস্তুতি</div>
+     <div class="abs" id="pa2" style="left:70px;top:380px;font-family:Hind;font-weight:700;font-size:54px;color:#33415C">✦ মজবুত ভিত</div>
+     <div class="abs" id="pa3hl" style="left:92px;top:560px;width:600px;height:120px;background:var(--yellow);border-radius:14px;transform-origin:left;transform:rotate(-2deg)"></div>
+     <div class="abs" id="pa3" style="left:0;right:0;top:500px;text-align:center;font-family:Mont;font-weight:900;font-size:150px;color:var(--navy)">Class 8</div>
+    </div>
+    <!-- page B -->
+    <div class="layer" id="pb">
+     <div class="abs cx" id="pbh" style="top:40px"><span class="pill" style="background:#fff;border:3px solid #E1E8F3;padding:8px 30px 8px 14px"><img src="assets/logo.png" style="height:104px"><span class="body" style="color:var(--royal);font-size:40px">স্পৃহা এডুকেশন কেয়ার</span></span></div>
+     <div class="abs cx" id="pbs" style="top:200px;font-family:Mont;font-weight:800;font-size:30px;letter-spacing:6px;color:#8A96AD">2027 CHECKLIST</div>
+     <div id="rows"></div>
+    </div>
+   </div>
+   <div class="abs" id="pgturn" style="left:30px;top:70px;width:780px;height:800px;background:#F3EEE2;border-radius:10px;transform-origin:50% 0%;display:none"></div>
+  </div>
+ </div>
+
+ <!-- S5 : calendar -->
+ <div class="layer hide" id="s5">
+  <div class="abs cx" id="t6" style="top:280px;font-family:Mont;font-weight:900;font-size:104px;line-height:1.05"><span class="y">CLASS 8</span><br><span style="font-size:70px;letter-spacing:8px">NEW BATCH</span></div>
+  <div class="abs" id="cal" style="left:150px;top:600px;width:780px;height:820px;transform-origin:50% -40px">
+   <div class="abs" style="inset:0;background:#fff;border-radius:28px;box-shadow:0 30px 70px rgba(0,0,0,.45);overflow:hidden">
+    <div style="height:170px;background:var(--royal);display:flex;flex-direction:column;align-items:center;justify-content:center">
+     <div style="font-family:Mont;font-weight:900;font-size:76px;letter-spacing:6px;line-height:1">JANUARY</div>
+     <div style="font-family:Mont;font-weight:800;font-size:44px;color:var(--yellow);letter-spacing:10px;margin-top:8px">2027</div>
+    </div>
+    <svg width="780" height="650" style="top:170px" id="calgrid"></svg>
+   </div>
+   <svg width="780" height="80" style="top:-40px" id="calrings"></svg>
+   <div class="abs" id="stamp" style="left:120px;top:430px;transform-origin:center"><span style="display:inline-block;background:var(--yellow);color:var(--navy);font-family:Disp;font-weight:800;font-size:110px;line-height:1.15;padding:4px 50px 0;border-radius:22px;border:6px solid var(--navy);box-shadow:0 20px 50px rgba(0,0,0,.4)">ভর্তি চলছে!</span></div>
+  </div>
+ </div>
+
+ <!-- S6 : final -->
+ <div class="layer hide" id="s6">
+  <div class="abs" id="hex" style="left:390px;top:170px;width:300px;height:330px">
+   <svg width="300" height="330" viewBox="-150 -165 300 330"><polygon id="hexo" fill="none" stroke="#FFCE27" stroke-width="4"/><polygon id="hexw" fill="#fff"/></svg>
+   <img src="assets/logo.png" style="position:absolute;left:74px;top:45px;height:240px">
+  </div>
+  <div class="abs cx" id="f0" style="top:520px;font-family:Mont;font-weight:800;font-size:34px;letter-spacing:8px;color:var(--yellow)">HAPPY NEW YEAR 2027</div>
+  <div class="abs cx" id="f1" style="top:575px;font-family:Mont;font-weight:900;font-size:78px;line-height:1.1;white-space:nowrap">CLASS 8 <span class="y">NEW BATCH</span></div>
+  <div class="abs cx" id="f2" style="top:692px"><span class="pill" style="border:4px solid var(--yellow);font-family:Mont;font-weight:800;font-size:44px;letter-spacing:6px;padding:6px 38px">JANUARY 2027</span></div>
+  <div class="abs cx" id="f3" style="top:800px"><span style="display:inline-block;background:var(--yellow);color:var(--navy);font-family:Disp;font-weight:800;font-size:84px;line-height:1.15;padding:4px 56px 0;border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35)">ভর্তি চলছে</span></div>
+  <div class="abs cx disp" id="f4" style="top:950px;font-size:58px">আজই কল করুন</div>
+  <div class="abs" id="f5" style="left:120px;top:1040px;width:840px;height:168px;border-radius:84px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.45);display:flex;align-items:center;overflow:hidden">
+   <div id="f5ic" style="flex:none;width:128px;height:128px;margin-left:20px;border-radius:50%;background:var(--royal2);display:flex;align-items:center;justify-content:center">
+    <svg width="66" height="66" viewBox="0 0 24 24" style="position:static"><path fill="#FFCE27" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+   <div id="f5n" style="flex:1;text-align:center;font-family:Mont;font-weight:800;font-size:84px;color:var(--navy);margin-right:28px;white-space:nowrap">01341-629475</div>
+   <div id="f5sh" class="abs" style="top:0;bottom:0;width:160px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent)"></div>
+  </div>
+  <div class="abs cx" id="f6" style="top:1240px"><span class="pill" style="background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.35);padding:12px 34px 8px 24px">
+   <svg width="40" height="52" viewBox="0 0 24 30" style="position:static"><path fill="#FFCE27" d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 30 12 30s12-9.2 12-18.1C24 5.3 18.6 0 12 0zm0 16.6a4.7 4.7 0 1 1 0-9.4 4.7 4.7 0 0 1 0 9.4z"/></svg>
+   <span class="body" style="font-size:40px">সেক্টর-০৬, রোড-১০, হাউজ-৩৪, উত্তরা, ঢাকা</span></span></div>
+  <div class="abs cx" id="f7" style="top:1345px;font-family:Disp;font-weight:800;font-size:54px;color:var(--yellow)">স্থির লক্ষ্যে সুনিশ্চিত যাত্রা...</div>
+ </div>
+
+ <!-- persistent 2027 badge -->
+ <div class="abs cx hide" id="badge" style="top:120px"><span class="pill" style="background:rgba(255,206,39,.12);border:3px solid var(--yellow);font-family:Mont;font-weight:900;font-size:56px;letter-spacing:10px;color:var(--yellow);padding:6px 40px">2027</span></div>
+ <div class="abs" id="flash" style="inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+</div>
+
+<script>
+// ================= utilities =================
+const OFF=0.2, VO_END=29.39;
+const c=x=>x+OFF;
+const DUR=+(VO_END+OFF+2.6).toFixed(2);           // 32.19 s, final card holds ~5 s after the number
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,p)=>a+(b-a)*p;
+const E={lin:t=>t,out:t=>1-Math.pow(1-t,3),out5:t=>1-Math.pow(1-t,5),in:t=>t*t*t,
+ io:t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,sio:t=>-(Math.cos(Math.PI*t)-1)/2,
+ back:t=>{const k=1.6;return 1+(k+1)*Math.pow(t-1,3)+k*Math.pow(t-1,2)},
+ soft:t=>{const k=.9;return 1+(k+1)*Math.pow(t-1,3)+k*Math.pow(t-1,2)}};
+const P=(t,a,d,e=E.out)=>e(cl((t-a)/d));
+function st(el,o){
+ if(typeof el==='string')el=$(el);let tr='';
+ if(o.x!==undefined||o.y!==undefined)tr+=`translate(${(o.x||0).toFixed(2)}px,${(o.y||0).toFixed(2)}px) `;
+ if(o.r)tr+=`rotate(${o.r.toFixed(2)}deg) `;
+ if(o.s!==undefined)tr+=`scale(${o.s.toFixed(4)}) `;
+ if(o.sx!==undefined||o.sy!==undefined)tr+=`scale(${(o.sx??1).toFixed(4)},${(o.sy??1).toFixed(4)}) `;
+ el.style.transform=tr;
+ if(o.o!==undefined)el.style.opacity=cl(o.o).toFixed(3);
+ if(o.blur!==undefined)el.style.filter=o.blur>.05?`blur(${o.blur.toFixed(2)}px)`:'none';
+ if(o.clip!==undefined)el.style.clipPath=o.clip;
+}
+const sa=(el,k,v)=>(typeof el==='string'?$(el):el).setAttribute(k,v);
+const vis=(id,on)=>$(id).classList.toggle('hide',!on);
+function prepKT(el){const out=[];
+ [...el.childNodes].forEach(n=>{
+  if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;
+   if(/^\s+$/.test(w)){out.push(document.createTextNode(w));return;}
+   const s=document.createElement('span');s.className='w';s.textContent=w;out.push(s);});}
+  else if(n.nodeName==='BR')out.push(n.cloneNode());
+  else{const s=document.createElement('span');s.className='w';s.appendChild(n.cloneNode(true));out.push(s);}});
+ el.innerHTML='';out.forEach(n=>el.appendChild(n));}
+function kin(id,t,a,{stg=.07,d=.6,dy=60,out=null}={}){
+ $(id).querySelectorAll(':scope > .w').forEach((w,i)=>{const p=P(t,a+i*stg,d,E.soft);const q=cl((t-a-i*stg)/(d*.55));
+  let o=q,y=(1-p)*dy,b=(1-q)*10;
+  if(out!==null){const e=P(t,out+i*.03,.35,E.in);o*=1-e;y-=e*40;b+=e*8;}
+  st(w,{y,o,blur:b});});}
+let seed=1;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const DX=.5,DY=-.36;
+function hexPts(r){let p=[];for(let i=0;i<6;i++){const a=(-90+i*60)*Math.PI/180;p.push(`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)}`)}return p.join(' ')}
+// seven-segment geometric digits (scaled)
+const SG={W:184,H:336,T:38};
+function segPoly(s){const {W,H,T}=SG,h=T/2,g=6;
+ const hz=yc=>{const x1=h+g,x2=W-h-g;return`${x1},${yc} ${x1+h},${yc-h} ${x2-h},${yc-h} ${x2},${yc} ${x2-h},${yc+h} ${x1+h},${yc+h}`};
+ const vt=(xc,y1,y2)=>{y1+=g;y2-=g;return`${xc},${y1} ${xc+h},${y1+h} ${xc+h},${y2-h} ${xc},${y2} ${xc-h},${y2-h} ${xc-h},${y1+h}`};
+ return {a:hz(h),g:hz(H/2),d:hz(H-h),f:vt(h,h,H/2),e:vt(h,H/2,H-h),b:vt(W-h,h,H/2),c:vt(W-h,H/2,H-h)}[s];}
+function seg(s,front,back,cls=''){let o=`<g class="sg ${cls}" data-s="${s}">`;
+ for(let i=8;i>=1;i--){const k=i/8;o+=`<polygon points="${segPoly(s)}" transform="translate(${22*DX*k*2},${22*DY*k*2})" fill="${back}"/>`;}
+ return o+`<polygon points="${segPoly(s)}" fill="${front}"/></g>`;}
+const DIG={2:'abged',0:'abcdef',6:'afgedc',7:'abc'};
+
+// ================= fireworks =================
+// [time (video s), x, y, colour, size]
+const BURSTS=[];
+function burst(t,x,y,col,n=34,sp=360){BURSTS.push({t,x,y,col,n,sp});}
+function buildFW(){
+ [[3.95,300,430,'#FFCE27'],[4.2,800,360,'#FFFFFF'],[4.45,540,250,'#7FB8FF'],[4.8,190,620,'#FFCE27'],[5.1,890,560,'#FF9F43'],
+  [5.45,330,320,'#FFFFFF'],[5.75,760,280,'#FFCE27'],[6.1,540,420,'#7FB8FF'],
+  [21.55,250,520,'#FFCE27'],[21.7,830,470,'#FFFFFF'],[21.9,540,330,'#7FB8FF'],
+  [22.75,200,1560,'#FFCE27'],[23.2,880,1520,'#FFFFFF'],[24.6,160,330,'#7FB8FF'],[26.2,920,300,'#FFCE27'],
+  [27.8,220,1600,'#FFFFFF'],[29.3,860,1580,'#FFCE27'],[30.6,540,1650,'#7FB8FF']]
+  .forEach(([t,x,y,col])=>burst(c(t),x,y,col));
+ seed=77;let s='<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#glow)">';
+ BURSTS.forEach((b,bi)=>{b.p=[];s+=`<line id="rk${bi}" stroke="${b.col}" stroke-width="4" stroke-linecap="round" opacity="0"/>`;
+  for(let i=0;i<b.n;i++){const a=i/b.n*Math.PI*2+rnd()*.2,v=b.sp*(.65+rnd()*.45);b.p.push([Math.cos(a)*v,Math.sin(a)*v]);
+   s+=`<line class="fp${bi}" stroke="${b.col}" stroke-width="${3+rnd()*2.5}" stroke-linecap="round" opacity="0"/>`;}});
+ $('fw').innerHTML=s+'</g>';
+}
+function drawFW(t){
+ BURSTS.forEach((b,bi)=>{
+  const rk=$('rk'+bi),lt=t-(b.t-.55);
+  if(lt>0&&lt<.55){const p=E.out(lt/.55),y0=1950,yy=lerp(y0,b.y,p),yt=lerp(y0,b.y,E.out(Math.max(0,lt-.12)/.55));
+   sa(rk,'x1',b.x);sa(rk,'x2',b.x);sa(rk,'y1',yt);sa(rk,'y2',yy);sa(rk,'opacity',.8);}else sa(rk,'opacity',0);
+  const tau=t-b.t;const ls=document.querySelectorAll('.fp'+bi);
+  if(tau<0||tau>1.9){if(ls[0].getAttribute('opacity')!=='0')ls.forEach(l=>sa(l,'opacity',0));return;}
+  const pos=(v,tt)=>{const d=1-Math.exp(-tt*2.4);return [b.x+v[0]*d/2.4,b.y+v[1]*d/2.4+90*tt*tt];};
+  const fade=cl(1-(tau-.7)/1.2)*(tau<.05?tau/.05:1);
+  ls.forEach((l,i)=>{const [x2,y2]=pos(b.p[i],tau),[x1,y1]=pos(b.p[i],Math.max(0,tau-.09));
+   sa(l,'x1',x1);sa(l,'y1',y1);sa(l,'x2',x2);sa(l,'y2',y2);sa(l,'opacity',(fade*(i%3?1:.7*(.6+.4*Math.sin(tau*40+i)))).toFixed(3));});
+ });
+}
+
+// ================= build =================
+function build(){
+ // sky: stars
+ seed=3;let s='';for(let i=0;i<90;i++)s+=`<circle class="star" data-p="${rnd()*6.28}" data-s="${.6+rnd()*1.6}" cx="${rnd()*1080}" cy="${rnd()*1500}" r="${.8+rnd()*2.2}" fill="#fff"/>`;
+ s+=`<ellipse cx="540" cy="2050" rx="900" ry="420" fill="#1F65AD" opacity=".25"/>`;
+ $('sky').innerHTML=s;
+ // clock
+ let ticks='';for(let i=0;i<12;i++){const a=i*30*Math.PI/180;ticks+=`<line x1="${Math.sin(a)*96}" y1="${-Math.cos(a)*96}" x2="${Math.sin(a)*(i%3?106:112)}" y2="${-Math.cos(a)*(i%3?106:112)}" stroke="${i===0?'#FFCE27':'#fff'}" stroke-width="${i%3?4:8}" stroke-linecap="round"/>`;}
+ $('clock').innerHTML=`<g id="clk" transform="translate(540,450)"><circle r="160" fill="#FFCE27" opacity="0" id="clkg"/>
+  <circle r="128" fill="rgba(16,28,53,.6)" stroke="#fff" stroke-width="7"/>${ticks}
+  <line id="hh" x1="0" y1="0" x2="0" y2="-56" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <line id="mh" x1="0" y1="0" x2="0" y2="-88" stroke="#FFCE27" stroke-width="7" stroke-linecap="round"/><circle r="10" fill="#FFCE27"/></g>`;
+ // year digits
+ const x0=118,y0=700,gap=36;s='';
+ ['2','0','2'].forEach((d,i)=>{s+=`<g transform="translate(${x0+i*(SG.W+gap)},${y0})">${[...DIG[d]].map(q=>seg(q,'#F4F8FF','#4F72AE')).join('')}</g>`;});
+ const x3=x0+3*(SG.W+gap);
+ s+=`<g id="d6" transform="translate(${x3},${y0})">${[...DIG[6]].map(q=>seg(q,'#F4F8FF','#4F72AE','s6')).join('')}</g>`;
+ s+=`<g id="d7g" transform="translate(${x3+92},${y0+168})"><ellipse rx="210" ry="240" fill="url(#g7)" opacity="0" id="g7e"/></g>`;
+ s+=`<g id="d7" transform="translate(${x3},${y0})">${[...DIG[7]].map(q=>seg(q,'#FFCE27','#B8860B','s7')).join('')}</g>`;
+ $('year').innerHTML=`<defs><radialGradient id="g7"><stop offset="0" stop-color="#FFCE27" stop-opacity=".8"/><stop offset=".6" stop-color="#FFCE27" stop-opacity=".2"/><stop offset="1" stop-color="#FFCE27" stop-opacity="0"/></radialGradient></defs>`+s;
+ // planner (2.5D: page stack + cover + spiral)
+ s=`<rect x="22" y="78" width="820" height="830" rx="20" fill="#0B1A3A" opacity=".45" transform="translate(18,18)"/>
+  <rect x="10" y="50" width="820" height="840" rx="20" fill="#1F65AD"/>
+  <rect x="24" y="62" width="792" height="818" rx="12" fill="#E9E3D4"/><rect x="27" y="66" width="786" height="810" rx="11" fill="#F3EEE2"/>`;
+ for(let i=0;i<11;i++){const x=80+i*68;s+=`<rect x="${x-9}" y="58" width="18" height="30" rx="5" fill="#0B1A3A" opacity=".35"/><path d="M${x},84 v-58 a14,14 0 0 1 28,0 v40" fill="none" stroke="#B9C4D6" stroke-width="7" stroke-linecap="round"/>`;}
+ $('booksvg').innerHTML=s;
+ s='';for(let i=0;i<14;i++)s+=`<line x1="30" x2="750" y1="${230+i*52}" y2="${230+i*52}" stroke="#D8E2F0" stroke-width="2"/>`;
+ $('lines').innerHTML=s+`<line x1="40" x2="40" y1="0" y2="800" stroke="#F4B6B6" stroke-width="3"/>`;
+ const rows=['এক ব্যাচে সর্বোচ্চ ২০ জন','BUET ও মেডিকেলের মেন্টর','জুনিয়র বৃত্তির প্রস্তুতি'];
+ $('rows').innerHTML=rows.map((r,i)=>`<div class="abs" style="left:50px;top:${300+i*150}px;display:flex;align-items:center;gap:30px">
+   <div style="position:relative;width:84px;height:84px;border:6px solid #1F65AD;border-radius:16px;background:#fff">
+    <svg width="96" height="96" viewBox="0 0 96 96" style="left:-8px;top:-14px"><path class="tk" d="M14,50 L38,74 L86,14" stroke="#1FA463" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
+   <div class="rt" style="font-family:Mont,Hind;font-weight:700;font-size:48px;color:#10223D;white-space:nowrap">${r}</div></div>`).join('');
+ // calendar  (1 Jan 2027 = Friday)
+ const days=['S','M','T','W','T','F','S'];s='';
+ days.forEach((d,i)=>s+=`<text x="${70+i*106}" y="64" text-anchor="middle" font-family="Mont" font-weight="800" font-size="30" fill="${i==5?'#1F65AD':'#8A96AD'}">${d}</text>`);
+ for(let d=1;d<=31;d++){const k=d+4,col=k%7,row=Math.floor(k/7);
+  s+=`<text x="${70+col*106}" y="${140+row*96}" text-anchor="middle" font-family="Mont" font-weight="800" font-size="44" fill="${d==1?'#101C35':'#3A4866'}">${d}</text>`;}
+ s+=`<circle id="c1" cx="${70+5*106}" cy="${125}" r="44" fill="none" stroke="#FFCE27" stroke-width="9" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 ${70+5*106} 125)"/>`;
+ $('calgrid').innerHTML=s;
+ s='';for(let i=0;i<2;i++){const x=i?560:220;s+=`<rect x="${x-14}" y="0" width="28" height="58" rx="12" fill="#B9C4D6" stroke="#0B1A3A" stroke-width="4"/>`;}
+ $('calrings').innerHTML=s;
+ // final hex
+ sa('hexo','points',hexPts(158));sa('hexw','points',hexPts(148));
+ ['t1','t2','t3','t4','t5','f4','f7'].forEach(i=>prepKT($(i)));
+ buildFW();
+}
+
+// ================= per-frame =================
+function seek(t){
+ document.querySelectorAll('#sky .star').forEach(e=>sa(e,'opacity',(.35+.65*Math.abs(Math.sin(t*e.dataset.s+ +e.dataset.p))).toFixed(2)));
+ drawFW(t);
+ // ---------- S1/S2 countdown ----------
+ const s1on=t<c(6.9);vis('s1',s1on);
+ if(s1on){
+  const cl1=P(t,0,.6,E.back);sa('clk','transform',`translate(540,450) scale(${cl1})`);
+  const ct=P(t,.1,c(3.6)-.1,E.io);               // hands sweep to 12:00
+  sa('mh','transform',`rotate(${lerp(-150,360,ct)})`);sa('hh','transform',`rotate(${lerp(300,360,ct)})`);
+  sa('clkg','opacity',(P(t,c(3.6),.3)*(1-P(t,c(4.2),.8))*.45).toFixed(3));
+  $('clock').style.opacity=1-P(t,c(4.0),.4);
+  // digits build
+  document.querySelectorAll('#year .sg').forEach((g,i)=>{if(g.classList.contains('s7'))return;
+   const a=.15+i*.03,p=P(t,a,.45,E.back);g.style.transformBox='fill-box';g.style.transformOrigin='center';g.style.opacity=cl((t-a)*6);
+   if(g.classList.contains('s6')){const q=g.dataset.s,mt=c(3.75);
+    if('fged'.includes(q)){const k='fged'.indexOf(q),e=P(t,mt,.6,E.out);const ang=[-2.4,.3,2.6,1.6][k];
+     g.style.transform=`translate(${Math.cos(ang)*e*260}px,${Math.sin(ang)*e*260-e*80}px) rotate(${e*(k%2?160:-140)}deg) scale(${p*(1-e*.6)})`;g.style.opacity=cl((t-a)*6)*(1-e);}
+    else{g.style.transform=`scale(${p})`;g.style.opacity=cl((t-a)*6)*(1-P(t,mt,.25));}}
+   else g.style.transform=`scale(${p})`;});
+  document.querySelectorAll('#year .s7').forEach((g,i)=>{const q=g.dataset.s;g.style.transformBox='fill-box';g.style.transformOrigin='center';
+   if(q==='b'){const p=P(t,c(3.9),.5,E.back);g.style.transform=`scale(${p})`;g.style.opacity=cl((t-c(3.9))*5);}
+   else{g.style.transform='none';g.style.opacity=P(t,c(3.75),.25);}});
+  sa('g7e','opacity',(P(t,c(3.9),.6)*(.75+.25*Math.sin(t*4))).toFixed(3));
+  st('flash',{o:(t>c(3.85)&&t<c(4.2))?.35*(1-(t-c(3.85))/.35):0});
+  // year flies up to badge
+  const up=P(t,c(6.2),.65,E.io);
+  $('yearL').style.transformOrigin='540px 868px';st('yearL',{y:lerp(0,-708,up),s:lerp(1,.3,up),o:1-P(t,c(6.6),.25)});
+  st('yearL',{y:lerp(0,-708,up)-Math.sin(t*1.4)*6*(1-up),s:lerp(1,.3,up)*(1+.01*Math.sin(t*2)),o:1-P(t,c(6.6),.25)});
+  kin('t1',t,.2,{stg:.1,out:c(3.85)});
+  kin('t2',t,c(4.25),{stg:.1,out:c(6.15)});
+ }
+ // badge
+ const bOn=t>=c(6.65)&&t<c(22.4);vis('badge',bOn);if(bOn)st('badge',{s:P(t,c(6.65),.35,E.back),o:1-P(t,c(22.1),.3)});
+ // ---------- S3/S4 planner ----------
+ const s3on=t>=c(6.3)&&t<c(18.9);vis('s3',s3on);
+ if(s3on){
+  const en=P(t,c(6.3),.8,E.back),ex=P(t,c(18.3),.55,E.in);
+  st('book',{y:(1-en)*1200+ex*1300,r:lerp(8,0,en)+ex*-14+Math.sin(t*1.2)*.5});
+  kin('t3',t,c(6.5),{stg:.08,out:c(8.95)});
+  kin('t4',t,c(9.2),{stg:.08,out:c(11.4)});
+  kin('t5',t,c(11.65),{stg:.08,out:c(18.2)});
+  // page A
+  const flip=t>=c(11.3);vis('pa',!flip||t<c(11.5));vis('pb',t>=c(11.5));
+  st('pah',{clip:`inset(0 ${(1-P(t,c(6.7),.7,E.io))*100}% 0 0)`});
+  st('pahl',{sx:P(t,c(7.3),.4,E.io)});
+  st('pa1',{clip:`inset(0 ${(1-P(t,c(7.6),.6,E.io))*100}% 0 0)`});
+  st('pa2',{clip:`inset(0 ${(1-P(t,c(8.2),.6,E.io))*100}% 0 0)`});
+  const c8=P(t,c(9.45),.5,E.back);st('pa3',{s:lerp(.5,1,c8),o:cl((t-c(9.45))*5),r:lerp(-8,-2,c8)});
+  st('pa3hl',{sx:P(t,c(10.0),.45,E.io)});
+  // page turn: page lifts (scaleY 1->0 from top), revealing page B
+  const pt=cl((t-c(11.3))/.45);$('pgturn').style.display=pt>0&&pt<1?'block':'none';
+  st('pgturn',{sy:1-E.io(pt)});$('pgturn').style.filter=`brightness(${1-.25*pt})`;
+  // page B
+  st('pbh',{y:(1-P(t,c(11.7),.5,E.back))*-40,o:cl((t-c(11.7))*4)});
+  st('pbs',{o:P(t,c(12.0),.5)});
+  [c(13.3),c(15.05),c(16.8)].forEach((a,i)=>{const r=$('rows').children[i];
+   r.style.opacity=cl((t-a+.1)*5);
+   r.querySelector('.rt').style.clipPath=`inset(0 ${(1-P(t,a,.7,E.io))*100}% -20% 0)`;
+   r.querySelector('.tk').style.strokeDashoffset=1-P(t,a+.55,.35,E.io);
+   const pop=P(t,a+.55,.4,E.back);r.firstElementChild.style.transform=`scale(${t>a+.55?lerp(1.25,1,pop):1})`;});
+ }
+ // ---------- S5 calendar ----------
+ const s5on=t>=c(18.3)&&t<c(22.95);vis('s5',s5on);
+ if(s5on){
+  const sw=t-c(18.5);const drop=P(t,c(18.5),.55,E.out);
+  const ang=sw<0?-25:-25*Math.exp(-sw*3.2)*Math.cos(sw*7);
+  st('cal',{y:(1-drop)*-1300,r:ang});
+  const t6=P(t,c(18.55),.55,E.back);st('t6',{s:lerp(.7,1,t6),o:cl((t-c(18.55))*5)});
+  $('c1').style.strokeDashoffset=1-P(t,c(20.4),.6,E.io);
+  const sp=P(t,c(21.5),.4,E.back);st('stamp',{s:lerp(2.2,1,sp),r:lerp(-25,-8,sp),o:cl((t-c(21.5))*7)});
+  const ex=P(t,c(22.4),.5,E.in);$('s5').style.opacity=1-ex;$('s5').style.transform=`scale(${1+ex*.25})`;
+ }
+ // ---------- S6 final ----------
+ const s6on=t>=c(22.4);vis('s6',s6on);
+ if(s6on){
+  const en=P(t,c(22.4),.6);$('s6').style.opacity=en;
+  const hx=P(t,c(22.45),.7,E.back);st('hex',{s:hx,r:(1-hx)*-60});
+  sa('hexo','transform',`rotate(${(t-c(22.4))*8})`);
+  st('f0',{o:P(t,c(22.7),.6)});$('f0').style.letterSpacing=lerp(20,8,P(t,c(22.7),.8))+'px';
+  st('f1',{s:lerp(.7,1,P(t,c(22.6),.5,E.back)),o:cl((t-c(22.6))*5)});
+  st('f2',{s:P(t,c(22.8),.45,E.back)});
+  st('f3',{s:lerp(1.5,1,P(t,c(22.95),.45,E.back)),o:cl((t-c(22.95))*6),r:-2});
+  kin('f4',t,c(22.65),{stg:.08,dy:40});
+  const ph=P(t,c(23.55),.55,E.back);st('f5',{s:lerp(.7,1,ph)*(t>c(24.2)?1+.012*Math.sin((t-c(24.2))*4):1),o:cl((t-c(23.55))*5)});
+  // digits of the number reveal as they are read out (23.6 -> 26.8)
+  const nr=P(t,c(23.6),3.1,E.lin);$('f5n').style.clipPath=`inset(0 ${(1-nr)*100}% 0 0)`;
+  const ring=(t-c(24.0))%2.2;st('f5ic',{r:t>c(24.0)&&ring<.6?Math.sin(ring*50)*10*(1-ring/.6):0});
+  $('f5sh').style.left=lerp(-200,1000,P(t,c(27.3),1.0,E.io))+'px';
+  const ad=P(t,c(27.1),.55,E.out5);st('f6',{y:(1-ad)*50,o:ad});
+  kin('f7',t,c(28.7),{stg:.1,dy:40});
+ }
+}
+build();window.seek=seek;window.DUR=DUR;
+function cover(){seek(c(22.4)+3.6);
+ ['f4','f5','f6','f7'].forEach(i=>$(i).style.opacity=1);$('f5n').style.clipPath='none';
+ $('f4').querySelectorAll('.w,:scope>*').forEach(w=>st(w,{o:1,y:0,blur:0}));
+ $('f7').querySelectorAll('.w').forEach(w=>st(w,{o:1,y:0,blur:0}));}
+const q=new URLSearchParams(location.search);
+if(q.has('t'))document.fonts.ready.then(()=>seek(+q.get('t')));
+if(q.has('cover'))document.fonts.ready.then(cover);
+</script>
+</body></html>
