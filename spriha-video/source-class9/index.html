@@ -130,7 +130,7 @@ body{font-family:'Hind Siliguri',sans-serif;color:var(--cloud);-webkit-font-smoo
     </div>
   </div>
   <div class="a center h sun" data-in="35.68" data-out="99" data-fx="up" style="top:1310px;font-size:70px"><span class="seq" data-show="35.68">স্থির লক্ষ্যে</span> <span class="seq" data-show="36.82">সুনিশ্চিত যাত্রা...</span></div>
-  <div class="a center" data-in="37.9" data-out="99" data-fx="pop" style="top:1440px"><div class="stk" style="background:var(--jade);font-size:54px">🎯 আজই ফ্রি ক্লাসে সিট বুক করো</div></div>
+  <div class="a center" data-in="37.9" data-out="99" data-fx="pop" style="top:1440px"><div class="stk" style="background:var(--jade);font-size:54px">🎯 আজই সিট বুক করো</div></div>
 
   <!-- mini brand pill -->
   <div class="a" id="mini" style="left:56px;top:96px;opacity:0;display:flex;align-items:center;gap:16px;background:var(--cloud);border:4px solid var(--ink);border-radius:999px;padding:10px 28px 10px 12px;box-shadow:6px 7px 0 rgba(0,0,0,.45)">
@@ -161,7 +161,6 @@ const PAL=[
  [6.89,['#0F5E54','#19C3A0','#3A1E5C','#5B8CFF'],'#0f1d2b'],
  [13.5,['#3A1E5C','#5B8CFF','#19C3A0','#6b2fa0'],'#14112B'],
  [19.58,['#3A1E5C','#FF5A36','#FFC53D','#5B2A86'],'#1a1030'],
- [23.41,['#FF5A36','#FF8A3D','#FFC53D','#c2381c'],'#7a1d0c'],
  [25.05,['#3A1E5C','#19C3A0','#5B8CFF','#FF5A36'],'#14112B'],
 ];
 function hex(c){return[parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)]}
@@ -186,12 +185,12 @@ function drawFX(t){
   parts.forEach(p=>{const y=(p.y-t*p.sp+H*10)%H,x=p.x+Math.sin(t*.7+p.ph)*30;cx.save();cx.translate(x,y);cx.rotate(t*.4+p.ph);cx.globalAlpha=.22;cx.strokeStyle='#F4F1EA';cx.lineWidth=4;cx.beginPath();
     if(p.k==0){cx.moveTo(-p.s,0);cx.lineTo(p.s,0);cx.moveTo(0,-p.s);cx.lineTo(0,p.s)}else if(p.k==1){cx.arc(0,0,p.s*.8,0,7)}else if(p.k==2){cx.moveTo(0,-p.s);cx.lineTo(p.s,p.s);cx.lineTo(-p.s,p.s);cx.closePath()}else{for(let q=0;q<6;q++){const a=q*Math.PI/3;cx.lineTo(Math.cos(a)*p.s,Math.sin(a)*p.s)}cx.closePath()}
     cx.stroke();cx.restore()});
-  const tb=t-23.41;if(tb>0&&tb<2.5)conf.forEach(c=>{const x=540+Math.cos(c.a)*c.v*tb,y=900+Math.sin(c.a)*c.v*tb+900*tb*tb;cx.save();cx.translate(x,y);cx.rotate(c.rot+c.vr*tb);cx.globalAlpha=clamp(1-(tb-1.7)/.8);cx.fillStyle=c.c;cx.fillRect(-c.w/2,-c.h/2,c.w,c.h);cx.restore()});
+  const tb=-1;if(false)conf.forEach(c=>{const x=540+Math.cos(c.a)*c.v*tb,y=900+Math.sin(c.a)*c.v*tb+900*tb*tb;cx.save();cx.translate(x,y);cx.rotate(c.rot+c.vr*tb);cx.globalAlpha=clamp(1-(tb-1.7)/.8);cx.fillStyle=c.c;cx.fillRect(-c.w/2,-c.h/2,c.w,c.h);cx.restore()});
   const tc=t-37.9;if(tc>0)conf.slice(0,60).forEach((c,i)=>{const x=(i*97)%W+Math.sin(tc*2+i)*40,y=-60+((tc*c.v*.3+i*53)%(H+120));cx.save();cx.translate(x,y);cx.rotate(c.rot+c.vr*tc*.3);cx.globalAlpha=.9*clamp(tc*2);cx.fillStyle=c.c;cx.fillRect(-c.w/2,-c.h/2,c.w,c.h);cx.restore()});
 }
 // ---------- circular "blob" wipe transitions ----------
 const wc=$('wipe').getContext('2d');
-const WIPES=[[6.89,'#19C3A0'],[13.54,'#5B8CFF'],[19.58,'#FFC53D'],[23.41,'#FF5A36'],[25.05,'#F4F1EA']];
+const WIPES=[[6.89,'#19C3A0'],[13.54,'#5B8CFF'],[19.58,'#FFC53D'],[25.05,'#F4F1EA']];
 function drawWipe(t){
   wc.clearRect(0,0,W,H);
   WIPES.forEach(([b,c])=>{const d=.55,k=seg(t,b-.2,b-.2+d);if(k<=0||k>=1)return;
@@ -248,7 +247,7 @@ function applyItem(it,t){
   el.style.filter=blur>.3?`blur(${blur.toFixed(1)}px)`:'none';
 }
 
-function render(t){
+function renderSrc(t){
   drawMesh(t);
   $('dotr').setAttribute('transform',`translate(${(t*18)%44} ${(t*26)%44})`);
   // shake
@@ -285,7 +284,7 @@ function render(t){
   $('ctaLogo').style.transform=`scale(${1+.1*Math.sin(Math.PI*seg(t,33.9,34.6))}) rotate(${Math.sin(Math.PI*seg(t,33.9,34.6))*-3}deg)`;
   drawCap(t);drawFX(t);drawWipe(t);drawGrain(t);
 }
-window.render=render;render(0);
+const CUT0=22.0,CUTD=2.88;window.render=t=>renderSrc(t>=CUT0?t+CUTD:t);window.render(0);
 </script>
 </body>
 </html>
